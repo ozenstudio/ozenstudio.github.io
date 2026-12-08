@@ -91,6 +91,9 @@
   .play small { display: block; font-size: 12px; line-height: 1.1; opacity: 0.8; }
   .play b { display: block; font-size: 19px; line-height: 1.1; }
   .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .gp-badge { display: inline-block; line-height: 0; margin: -13px -12px -13px -13px; transition: transform .15s; }
+  .gp-badge img { height: 84px; width: auto; display: block; }
+  .gp-badge:hover, .gp-badge:focus-visible { transform: translateY(-2px); outline: none; }
   .btn-paper { background: #fff3d6; color: var(--ink); border: 2px solid #e5c77f; padding: 9px 18px; font-size: 15px; }
   .btn-paper:hover, .btn-paper:focus-visible { border-color: var(--red); outline: none; }
 
@@ -218,8 +221,8 @@
           <li><span class="tr">12 dilde oynanabilir</span><span class="en">Playable in 12 languages</span></li>
         </ul>
         <div class="cta-row">
-          <a class="play tr" href="https://play.google.com/store/apps/details?id=com.ozenstudio.meowout&amp;hl=tr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4c0 .8.9 1.3 1.6.9l13.1-8.2c.6-.4.6-1.4 0-1.8L7.6 2.9C6.9 2.5 6 3 6 3.8z" fill="#fff"/></svg><span><small>Şimdi indir</small><b>Google Play</b></span></a>
-          <a class="play en" href="https://play.google.com/store/apps/details?id=com.ozenstudio.meowout&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4c0 .8.9 1.3 1.6.9l13.1-8.2c.6-.4.6-1.4 0-1.8L7.6 2.9C6.9 2.5 6 3 6 3.8z" fill="#fff"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+          <a class="gp-badge tr" href="https://play.google.com/store/apps/details?id=com.ozenstudio.meowout&amp;hl=tr" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png" alt="Google Play'den alın" width="646" height="250"></a>
+          <a class="gp-badge en" href="https://play.google.com/store/apps/details?id=com.ozenstudio.meowout&amp;hl=en" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250"></a>
           <a class="btn btn-paper" href="privacy.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a>
         </div>
       </div>
@@ -278,7 +281,7 @@
       <a href="https://www.tiktok.com/@meowoutlovelycats" target="_blank" rel="noopener">TikTok</a>
       <a href="https://www.youtube.com/channel/UCVgBTSEfvXAijwSE5V1-jag" target="_blank" rel="noopener">YouTube</a>
     </nav>
-    <span class="copy">© 2026 Ozen Studio</span>
+    <span class="copy">© 2026 Ozen Studio · <span class="tr">Google Play ve Google Play logosu, Google LLC'nin ticari markalarıdır.</span><span class="en">Google Play and the Google Play logo are trademarks of Google LLC.</span></span>
   </div>
 </footer>
 
